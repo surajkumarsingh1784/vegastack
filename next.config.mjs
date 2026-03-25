@@ -8,10 +8,6 @@ const nextConfig = {
       },
     ],
   },
-  // Disable Turbopack to avoid Jest worker issues
-  experimental: {
-    turbo: false,
-  },
 };
 
 export default nextConfig;
